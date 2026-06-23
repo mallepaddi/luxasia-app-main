@@ -1,0 +1,309 @@
+.row {
+  margin-left: 0px !important;
+  margin-right: 0px !important;
+}
+.css-1aquho2-MuiTabs-indicator {
+  background-color: #347a89 !important;
+}
+.css-1h9z7r5-MuiButtonBase-root-MuiTab-root.Mui-selected {
+  color: #347a89 !important;
+}
+.css-1pahdxg-control {
+  box-shadow: #347a89 !important;
+  border-color: #347a89 !important;
+  height: 50px !important;
+}
+.css-1fhf3k1-control {
+  height: 50px !important;
+}
+.css-1pahdxg-control :hover {
+  border-color: #347a89 !important;
+}
+.css-k008qs {
+  justify-content: space-between !important;
+}
+.css-1q2h7u5.Mui-selected {
+  color: #347a89 !important;
+}
+.css-ttwr4n {
+  background-color: #347a89 !important;
+}
+
+.form-control {
+  height: 50px !important;
+  font-family: 'Montserrat' !important;
+  background-color: #f5f5f5 !important;
+  font-size: 18px !important;
+  font-weight: bold !important;
+}
+.css-1uccc91-singleValue {
+  font-weight: bold !important;
+}
+.css-yk16xz-control {
+  height: 50px !important;
+  font-family: 'Montserrat' !important;
+  background-color: #f5f5f5 !important;
+}
+.accordion__button:before {
+  color: #347a89 !important;
+}
+.accordianFontcolor {
+  color: #61615f !important;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+}
+.navbar {
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+  background: #ffffff;
+  /* gray shadow */
+  box-shadow: 0px 0px 10px rgba(109, 119, 127, 0.3);
+  padding-left: 4.5rem !important;
+  padding-right: 4.5rem !important;
+}
+.navText {
+  position: static;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 27px;
+  color: #61615f !important;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+.dropDownItem:active {
+  background-color: #ffffff !important;
+  color: #61615f !important;
+}
+.navLinkColor {
+  color: #61615f !important;
+}
+.navLinkColor:hover {
+  color: #347a89 !important;
+}
+.footer {
+  height: 66px;
+  /* light C2 */
+  background: linear-gradient(0deg, rgba(26, 74, 90, 0.1), rgba(26, 74, 90, 0.1)), #ffffff;
+}
+.fotterText {
+  padding: 1.5rem !important;
+  // font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  /* identical to box height */
+
+  /* gray 2 */
+
+  color: #6e7c8a;
+}
+.bannerText {
+  /* H1 */
+
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 51px;
+  text-align: center;
+
+  /* white */
+
+  color: #ffffff;
+}
+.iconsBackground {
+  border: 1px solid #ecf8fb;
+  border-radius: 40px;
+  background: #ecf8fb;
+  width: 55.72px;
+  height: 55.72px;
+}
+.homecards {
+  width: 424.2px;
+  height: 227.33px;
+  background: #ffffff;
+  border: 1px solid #347a89;
+  box-sizing: border-box;
+  box-shadow: 0px 4px 8px rgba(56, 56, 48, 0.1);
+  border-radius: 8px;
+}
+.cardButtons {
+  height: 48px;
+  background: #347a89 !important;
+  box-shadow: 0px 4px 5px rgba(0, 0, 0, 0.05) !important;
+  border-radius: 50px !important;
+  margin-top: 45px !important;
+  margin-left: 42px !important;
+  margin-right: 42px !important;
+  color: #ffffff;
+  padding: 10px 119px 10px 119px !important;
+}
+.cardButtons:hover {
+  color: #ffffff !important;
+  text-decoration: none;
+}
+.fotterCard {
+  padding: 33px 0px 30px 0px !important;
+  background-color: #000000 !important;
+}
+
+.MuiTabs-flexContainer.css-heg063-MuiTabs-flexContainer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-around !important;
+}
+.productwarrentybannermargins {
+  margin: 50px 125px 50px 125px !important;
+}
+.bannerBackground {
+  background-color: #347a89 !important;
+}
+.divider {
+  border: 1px solid #347a89 !important;
+  margin-top: 10px !important;
+  margin-bottom: 60px !important;
+}
+.RegCard {
+  margin-left: 120px !important;
+  margin-right: 120px !important;
+  .row {
+    justify-content: center;
+    display: flex;
+  }
+}
+.successCard {
+  justify-content: center;
+  width: 555.48px;
+  height: 348.56px;
+  // left: 662.76px;
+  // top: 903.25px;
+
+  /* white */
+
+  background: #ffffff;
+  /* cyan */
+
+  border: 1px solid #347a89;
+  box-sizing: border-box;
+  margin: 0px 320px 0px 320px !important;
+  bottom: 100px !important;
+
+  /* drop shadow */
+
+  box-shadow: 0px 4px 8px rgba(56, 56, 48, 0.1);
+}
+
+/* Media Query */
+
+@media (max-width: 576px) {
+  .homeBanner {
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    width: 100% !important;
+  }
+  .homecards {
+    width: 326.2px;
+    height: 200.33px;
+    padding: 0.5rem !important;
+  }
+  .secondHomeCard {
+    margin-top: 40px !important;
+  }
+  .cardButtons {
+    margin-top: 0px !important;
+    padding: 4px 80px 4px 80px !important;
+  }
+  .secondCardButton {
+    margin-top: 25px !important;
+  }
+  .footerBanner {
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    width: 100% !important;
+    height: 250px !important;
+    background-color: #000000 !important;
+  }
+  .footer {
+    width: 100% !important;
+    height: 135px !important;
+  }
+  .navbar {
+    padding: 0rem !important;
+    width: 100% !important;
+  }
+  .mainLogo {
+    height: 70px !important;
+    width: 20vh !important;
+    margin-left: 10px !important;
+  }
+  .warrantyLogo {
+    height: 70px !important;
+    width: 15vh !important;
+  }
+  .navbar-togglar {
+    // background-color: #347a89 !important;
+    margin-right: 10px !important;
+    border: 1px solid #347a89 !important;
+  }
+  .bannerIcons {
+    margin: -205px 0px 0px 0px !important;
+  }
+  .navbar-brand {
+    margin-right: 0rem !important;
+  }
+  .brandImgs {
+    margin-top: 25px !important;
+    margin-left: -10px !important;
+  }
+  .tabBox {
+    display: none !important;
+  }
+  .productwarrentybannermargins {
+    margin: 0px !important;
+  }
+  .RegCard {
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    padding: 0rem !important;
+  }
+  .successCard {
+    justify-content: center;
+    width: 355.48px;
+    height: 390.56px;
+    // left: 662.76px;
+    // top: 903.25px;
+
+    /* white */
+
+    background: #ffffff;
+    /* cyan */
+
+    border: 1px solid #347a89;
+    box-sizing: border-box;
+    margin: 0px !important;
+    bottom: 100px !important;
+    margin-top: 100px !important;
+  }
+  .termsCard {
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+  }
+  .tabThereeText {
+    margin-bottom: 8px !important;
+  }
+  .tabThereeFirstHeading {
+    margin-top: 10px !important;
+  }
+  .dysonText {
+    margin-top: 15px !important;
+  }
+}
